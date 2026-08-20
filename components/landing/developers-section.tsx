@@ -31,26 +31,28 @@ const optimus = new Optimus({
   }
 })
 
-console.log('Live at:', app.url)`,
+console.log('Live at:', app.url
+
+`,
   },
 ];
 
 const features = [
   { 
-    title: "TypeScript native", 
-    description: "Full type safety with auto-generated types."
+    title: "Simple to use", 
+    description: "Clear interfaces that help your team get work done without a steep learning curve."
   },
   { 
-    title: "Zero config", 
-    description: "Sensible defaults that just work."
+    title: "Built around your workfloow", 
+    description: "We adapt the system to how your business actually operates."
   },
   { 
-    title: "Edge-ready", 
-    description: "Runs anywhere: Node, Deno, Bun, browsers."
+    title: "Connected by design", 
+    description: "Bring your tools, data, and processes together in one system."
   },
   { 
-    title: "12KB gzipped", 
-    description: "Lightweight with zero dependencies."
+    title: "Ready to grow", 
+    description: "Start with what you need today and expand as your business evolves."
   },
 ];
 
@@ -119,16 +121,15 @@ export function DevelopersSection() {
           >
             <span className="inline-flex items-center gap-3 text-sm font-mono text-muted-foreground mb-6">
               <span className="w-8 h-px bg-foreground/30" />
-              For developers
+              For your team
             </span>
             <h2 className="text-4xl lg:text-6xl font-display tracking-tight mb-8">
-              Built by devs.
+              Built for the people who use it.
               <br />
-              <span className="text-muted-foreground">For devs.</span>
+              <span className="text-muted-foreground">Designed around the way you work.</span>
             </h2>
             <p className="text-xl text-muted-foreground mb-12 leading-relaxed">
-              A thoughtfully designed SDK that gets out of your way. 
-              Ship faster with intuitive APIs and exceptional documentation.
+              We build software that fits your workflows, your team, and your business — without unnecessary complexity.
             </p>
             
             {/* Features */}

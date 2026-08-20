@@ -3,12 +3,12 @@
 import { useEffect, useState, useRef } from "react";
 
 const locations = [
-  { city: "San Francisco", region: "US West", latency: "12ms" },
-  { city: "New York", region: "US East", latency: "18ms" },
-  { city: "London", region: "Europe", latency: "24ms" },
-  { city: "Tokyo", region: "Asia Pacific", latency: "32ms" },
-  { city: "Sydney", region: "Oceania", latency: "45ms" },
-  { city: "Sao Paulo", region: "South America", latency: "38ms" },
+  { city: " Understand Business problem ", region: "Goals, constraints & opportunities", latency: "COMPLETE" },
+  { city: "Model Workflow & requirements", region: "Process, users & architecture", latency: "COMPLETE" },
+  { city: "Build Software & integrations", region: "Design, development & testing", latency: "COMPLETE" },
+  { city: "Measure Performance & results", region: "Usage, feedback & outcomes", latency: "ACTIVE" },
+  { city: "improve Next iteration", region: "Refinement, optimization & feedback", latency: "NEXT" },
+  { city: "Evolve", region: "New needs, capabilities & growth", latency: "ONGOING" },
 ];
 
 export function InfrastructureSection() {
@@ -47,31 +47,31 @@ export function InfrastructureSection() {
           >
             <span className="inline-flex items-center gap-3 text-sm font-mono text-muted-foreground mb-6">
               <span className="w-8 h-px bg-foreground/30" />
-              Infrastructure
+              Process
             </span>
             <h2 className="text-4xl lg:text-6xl font-display tracking-tight mb-8">
-              Global by
+              From problem 
               <br />
-              default.
+             to system.
             </h2>
             <p className="text-xl text-muted-foreground leading-relaxed mb-12">
-              Deploy once, run everywhere. Our edge network spans 17 data centers 
-              across 6 continents, delivering sub-50ms latency to 99% of the world.
+              We don't start with technology.
+              We start with the problem. Then we design the system around it.
             </p>
 
             {/* Stats */}
             <div className="grid grid-cols-3 gap-8">
               <div>
-                <div className="text-4xl lg:text-5xl font-display mb-2">17</div>
-                <div className="text-sm text-muted-foreground">Data centers</div>
+                <div className="text-4xl lg:text-5xl font-display mb-2">Get</div>
+                <div className="text-sm text-muted-foreground"> The problem first  </div>
               </div>
               <div>
-                <div className="text-4xl lg:text-5xl font-display mb-2">99.99%</div>
-                <div className="text-sm text-muted-foreground">Uptime SLA</div>
+                <div className="text-4xl lg:text-5xl font-display mb-2">Build</div>
+                <div className="text-sm text-muted-foreground">The right system</div>
               </div>
               <div>
-                <div className="text-4xl lg:text-5xl font-display mb-2">&lt;50ms</div>
-                <div className="text-sm text-muted-foreground">Global latency</div>
+                <div className="text-4xl lg:text-5xl font-display mb-2">Evolve</div>
+                <div className="text-sm text-muted-foreground">As needs change</div>
               </div>
             </div>
           </div>
@@ -85,7 +85,7 @@ export function InfrastructureSection() {
             <div className="border border-foreground/10">
               {/* Header */}
               <div className="px-6 py-4 border-b border-foreground/10 flex items-center justify-between">
-                <span className="text-sm font-mono text-muted-foreground">Edge Network</span>
+                <span className="text-sm font-mono text-muted-foreground">PROJECT PIPELINE</span>
                 <span className="flex items-center gap-2 text-xs font-mono text-green-600">
                   <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
                   All operational

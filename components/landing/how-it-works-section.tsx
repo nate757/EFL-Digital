@@ -5,38 +5,61 @@ import { useEffect, useRef, useState } from "react";
 const steps = [
   {
     number: "I",
-    title: "Connect your tools",
-    description: "Integrate with your existing stack in minutes. We support 200+ data sources out of the box.",
-    code: `import { optimus } from '@optimus/core'
+    title: "Plan",
+    description: "We align on goals, map your workflows, and define the right approach.",
+    code: `
+PROJECT GOALS
 
-optimus.connect({
-  source: 'your-database',
-  sync: true
-})`,
+Business Goals        User Experience
+──────────────        ───────────────
+Define objectives    Map user needs
+
+
+WORKFLOW
+
+Research ─────→ Architecture ─────→ Strategy
+    ✓                 ✓                  ✓
+
+PROJECT SCOPE                         100%
+████████████████████████████████████████`,
   },
   {
     number: "II",
-    title: "Build your workflow",
-    description: "Design powerful automations with our visual builder or write code directly.",
-    code: `optimus.workflow('process', {
-  trigger: 'event',
-  actions: [
-    'validate',
-    'transform', 
-    'deliver'
-  ]
-})`,
+    title: "Build",
+    description: "We design, develop, and test in short sprints, with you involved at every step.",
+    code: `  SYSTEM BUILD
+
+Frontend ───────┐
+                ├──→ API ───→ Database
+Backend ────────┘
+                  │
+                  ├──→ Authentication
+                  │
+                  └──→ Integrations
+
+BUILD STATUS                         78%
+███████████████████████████░░░░░░░░
+`,
   },
   {
     number: "III",
-    title: "Ship to production",
-    description: "Deploy globally with zero configuration. Your app goes live in under 30 seconds.",
-    code: `optimus.deploy({
-  target: 'production',
-  regions: 'auto'
-})
+    title: "Launch and support",
+    description: "We deploy in stages, monitor performance,and support you as you grow.",
+    code: `PRODUCTION
 
-// Deployed to 12 regions`,
+SYSTEM STATUS
+
+● ALL SYSTEMS OPERATIONAL
+
+
+UPTIME          USERS          REQUESTS
+99.98%         12,482          48.2K
+
+
+DEPLOYMENT
+
+Deploy ─────→ Live ─────→ Monitor ─────→ Improve
+   ✓            ✓             ✓              ●`,
   },
 ];
 
@@ -88,16 +111,16 @@ export function HowItWorksSection() {
         <div className="mb-16 lg:mb-24">
           <span className="inline-flex items-center gap-3 text-sm font-mono text-background/50 mb-6">
             <span className="w-8 h-px bg-background/30" />
-            Process
+            How we work
           </span>
           <h2
             className={`text-4xl lg:text-6xl font-display tracking-tight transition-all duration-700 ${
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
             }`}
           >
-            Three steps.
+            A three stage process,
             <br />
-            <span className="text-background/50">Infinite possibilities.</span>
+            <span className="text-background/50">Run the same way every time.</span>
           </h2>
         </div>
 
@@ -130,7 +153,7 @@ export function HowItWorksSection() {
                         <div 
                           className="h-full bg-background w-0"
                           style={{
-                            animation: 'progress 5s linear forwards'
+                            animation: 'progress 6s linear forwards'
                           }}
                         />
                       </div>
@@ -151,7 +174,7 @@ export function HowItWorksSection() {
                   <div className="w-3 h-3 rounded-full bg-background/20" />
                   <div className="w-3 h-3 rounded-full bg-background/20" />
                 </div>
-                <span className="text-xs font-mono text-background/40">workflow.ts</span>
+                <span className="text-xs font-mono text-background/40">workflow</span>
               </div>
 
               {/* Code content */}

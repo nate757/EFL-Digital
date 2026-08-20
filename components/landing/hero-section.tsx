@@ -75,7 +75,7 @@ export function HeroSection() {
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
-            <span className="block">Efl Digital</span>
+            <span className="block">Engineered</span>
             <span className="block">
               to{" "}
               <span className="relative inline-block">
@@ -146,10 +146,11 @@ export function HeroSection() {
           {[...Array(2)].map((_, i) => (
             <div key={i} className="flex gap-16">
               {[
-                { value: "20 days", label: "saved on builds", company: "NETFLIX" },
-                { value: "98%", label: "faster deployment", company: "STRIPE" },
-                { value: "300%", label: "throughput increase", company: "LINEAR" },
-                { value: "6x", label: "faster to ship", company: "NOTION" },
+                { value: "HealthCare", label: "patient data lakehouses", company: "clinical analytics platforms" },
+                { value: "Finance", label: "automated ledger systems",  },
+                { value: "Logistics", label: "warehouse management (WMS)", company: "REAL-TIME TELEMETRY" },
+                { value: "Saas", label: "MVP to scale engineering", company: "SCALABLE INFRASTRUCTURE" },
+                { value: "Manufacturing", label: "centralized data warehouses", company: "SNOWFLAKE / DATABRICKS" },
               ].map((stat) => (
                 <div key={`${stat.company}-${i}`} className="flex items-baseline gap-4">
                   <span className="text-4xl lg:text-5xl font-display">{stat.value}</span>

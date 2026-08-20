@@ -48,12 +48,12 @@ export function IntegrationsSection() {
             <span className="w-8 h-px bg-foreground/30" />
           </span>
           <h2 className="text-4xl lg:text-6xl font-display tracking-tight mb-6">
-            Works with everything
+            Your tools. 
             <br />
-            you already use.
+            One connected system.
           </h2>
           <p className="text-xl text-muted-foreground">
-            200+ pre-built integrations. Connect your entire stack in minutes.
+            Your business already has the tools it needs. We connect them, automate the gaps, and build around the way your team works.
           </p>
         </div>
 

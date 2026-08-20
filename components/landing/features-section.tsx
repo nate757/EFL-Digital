@@ -5,27 +5,25 @@ import { useEffect, useRef, useState } from "react";
 const features = [
   {
     number: "01",
-    title: "Instant Deployment",
-    description: "Push to production in seconds. Our edge network ensures your applications load instantly, anywhere in the world.",
-    visual: "deploy",
+    title: "Custom Software",
+    description: "Bespoke platforms built to your exact specifications. From MVPs to enterprise-grade solutions, we deliver software that scales.",
   },
   {
     number: "02",
-    title: "AI-Native Workflows",
-    description: "Build intelligent applications with built-in AI capabilities. From inference to training, everything scales automatically.",
+    title: "Data & BI",
+    description: "Data pipeline warehousing, and dashboards that turn scattered data into actionable insights your team can act on.",
     visual: "ai",
   },
   {
     number: "03",
-    title: "Real-time Collaboration",
-    description: "Work together seamlessly. Live preview, instant feedback, and version control that actually makes sense.",
+    title: "Automation",
+    description: "We remove the manual steps between your systems so your team spends time on judgement, not data entry.",
     visual: "collab",
   },
   {
     number: "04",
-    title: "Enterprise Security",
-    description: "Bank-grade encryption, SOC 2 compliance, and granular access controls. Your data stays yours.",
-    visual: "security",
+    title: "Cloud & Infrastructure",
+    description: "Secure, scalable cloud environments designed around your applications, data, and long-term growth.",
   },
 ];
 
@@ -283,7 +281,7 @@ function FeatureCard({ feature, index }: { feature: typeof features[0]; index: n
               {feature.description}
             </p>
           </div>
-          
+            
           {/* Visual */}
           <div className="flex justify-center lg:justify-end">
             <div className="w-48 h-40 text-foreground">
@@ -323,16 +321,16 @@ export function FeaturesSection() {
         <div className="mb-16 lg:mb-24">
           <span className="inline-flex items-center gap-3 text-sm font-mono text-muted-foreground mb-6">
             <span className="w-8 h-px bg-foreground/30" />
-            Capabilities
+            What we do
           </span>
           <h2
             className={`text-4xl lg:text-6xl font-display tracking-tight transition-all duration-700 ${
               isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
             }`}
           >
-            Everything you need.
+            Four disciplines. One team,
             <br />
-            <span className="text-muted-foreground">Nothing you don&apos;t.</span>
+            <span className="text-muted-foreground">end to end.</span>
           </h2>
         </div>
 
