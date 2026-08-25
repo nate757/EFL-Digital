@@ -5,33 +5,41 @@ import { Copy, Check } from "lucide-react";
 
 const codeExamples = [
   {
-    label: "Install",
-    code: `npm install @optimus/sdk
+    label: "Connect",
+    code: `CONNECTED SYSTEMS
 
-# or
-yarn add @optimus/sdk
-pnpm add @optimus/sdk`,
+CRM          ✓
+DATABASE     ✓
+PAYMENTS     ✓
+API          ✓
+
+4 SYSTEMS CONNECTED
+● CONNECTIONS HEALTHY`,
   },
   {
-    label: "Initialize",
-    code: `import { Optimus } from '@optimus/sdk'
+    label: "Configure",
+    code: `SYSTEM CONFIGURATION
 
-const optimus = new Optimus({
-  apiKey: process.env.OPTIMUS_KEY
-})`,
+Roles             04
+Workflows         12
+Automations       08
+Permissions       24
+
+CONFIGURATION
+████████████████ 100%
+
+● CONFIGURATION READY`,
   },
   {
-    label: "Deploy",
-    code: `const app = await optimus.deploy({
-  name: 'my-app',
-  region: 'auto',
-  scaling: {
-    min: 1,
-    max: 100
-  }
-})
+    label: "Operate",
+    code: `SYSTEM STATUS
 
-console.log('Live at:', app.url
+Uptime           99.99%
+Active users     1,284
+Tasks today      3,492
+Issues           00
+
+● ALL SYSTEMS OPERATIONAL
 
 `,
   },
