@@ -226,7 +226,7 @@ function SecurityVisual() {
   );
 }
 
-function AnimatedVisual({ type }: { type: string }) {
+function AnimatedVisual({ type }: { type?: string }) {
   switch (type) {
     case "deploy":
       return <DeployVisual />;
