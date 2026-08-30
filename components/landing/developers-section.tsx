@@ -227,7 +227,7 @@ export function DevelopersSection() {
             </div>
             
             {/* Links */}
-            <div className="mt-6 flex items-center gap-6 text-sm">
+            {/* <div className="mt-6 flex items-center gap-6 text-sm">
               <a href="#" className="text-foreground hover:underline underline-offset-4">
                 Read the docs
               </a>
@@ -235,7 +235,7 @@ export function DevelopersSection() {
               <a href="#" className="text-muted-foreground hover:text-foreground">
                 View on GitHub
               </a>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>
