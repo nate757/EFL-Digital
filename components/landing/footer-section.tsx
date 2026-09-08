@@ -29,9 +29,9 @@ const footerLinks = {
 
   Resources: [
     { name: "How It Works", href: "#how-it-works" },
-    { name: "Technologies", href: "#technologies" },
+    { name: "Technologies", href: "#integrations" },
     { name: "Integrations", href: "#integrations" },
-    { name: "FAQ", href: "#faq" },
+    { name: "Testimonials", href: "#TestimonialsSection" },
     { name: "Support", href: "#contact" },
   ],
 };
@@ -178,14 +178,14 @@ export function FooterSection() {
               <div className="space-y-5">
 
                 {/* Location */}
-                <div>
+                {/* <div>
                   <p className="text-sm text-muted-foreground">
                     Addis Ababa
                   </p>
                   <p className="text-sm text-muted-foreground">
                     Ethiopia
                   </p>
-                </div>
+                </div> */}
 
                 {/* Email */}
                 <div>

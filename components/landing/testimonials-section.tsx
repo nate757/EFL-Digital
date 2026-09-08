@@ -4,28 +4,28 @@ import { useEffect, useState } from "react";
 
 const testimonials = [
   {
-    quote: "Optimus transformed our deployment pipeline. What used to take hours now happens in seconds.",
+    quote: "The team delivered our custom enterprise software ahead of schedule with zero critical bugs on launch day.",
     author: "Sarah Chen",
     role: "CTO",
     company: "Meridian Labs",
     metric: "10x faster deployments",
   },
   {
-    quote: "The developer experience is unmatched. Our team's productivity has never been higher.",
+    quote: "Their project managers provided weekly milestone updates and responded to our change requests within hours.",
     author: "Marcus Webb",
     role: "Engineering Lead",
     company: "Flux Systems",
     metric: "40% more features shipped",
   },
   {
-    quote: "Finally, infrastructure that scales with our ambition. Zero downtime since we switched.",
+    quote: "They successfully modernized our decades-old legacy system into a fast, scalable cloud application without a single minute of unexpected downtime.",
     author: "Elena Rodriguez",
     role: "VP Engineering",
     company: "Beacon AI",
     metric: "99.99% uptime",
   },
   {
-    quote: "The integrations are seamless. We connected our entire stack in a single afternoon.",
+    quote: "Our mobile app traffic tripled after the launch, and the infrastructure handled the surge flawlessly thanks to their brilliant architecture design.",
     author: "James Liu",
     role: "Founder",
     company: "Prism Analytics",

@@ -21,9 +21,10 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'optimus - Platform to Create',
-  description: 'The creative platform for teams who ship. Build, deploy, and scale with unprecedented velocity.',
-  generator: 'v0.app',
+  title: 'Efl Digital Solutions — Transforming Data into Insights',
+  description:
+    'Efl Digital Solutions is a USA-based software solutions company building custom software, AI, and cloud systems that turn operational data into working solutions.',
+  generator: 'Efl Digital Solutions',
 }
 
 export default function RootLayout({
