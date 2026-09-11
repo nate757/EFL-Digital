@@ -9,7 +9,7 @@ const navLinks = [
   { name: "Services", href: "#features" },
   { name: "Process", href: "#how-it-works" },
   { name: "Industries", href: "#developers" },
-  { name: "FAQ", href: "#TestimonialsSection" },
+  { name: "Testimonials", href: "#TestimonialsSection" },
 ];
 
 export function Navigation() {
